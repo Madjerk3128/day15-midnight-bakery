@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  --bakery-sky: #0b1021;
+  --bakery-espresso: rgba(20, 13, 12, 0.78);
+  --bakery-espresso-deep: rgba(14, 9, 8, 0.88);
+  --bakery-amber: #f5b763;
+  --bakery-honey: #e08e45;
+  --bakery-rose: #f28ba8;
+  --bakery-cream: #fff5e6;
+  --bakery-cocoa: #3b2318;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--bakery-sky);
+  color: var(--bakery-cream);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-display {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-story {
+  font-family: "Literata", Georgia, serif;
+}
+
+.font-ui {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.bakery-glass {
+  background: var(--bakery-espresso);
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  border: 1px solid rgba(245, 183, 99, 0.24);
+  box-shadow:
+    0 14px 42px rgba(4, 6, 14, 0.55),
+    inset 0 1px 0 rgba(255, 245, 230, 0.1);
+}
+
+.bakery-card-warm {
+  background: linear-gradient(
+    145deg,
+    rgba(28, 17, 15, 0.86),
+    rgba(16, 11, 14, 0.82)
+  );
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(245, 183, 99, 0.34);
+  box-shadow:
+    0 18px 50px rgba(0, 0, 0, 0.62),
+    0 0 36px rgba(245, 183, 99, 0.14),
+    inset 0 1px 0 rgba(255, 240, 214, 0.16);
+}
+
+.text-warm-glow {
+  text-shadow:
+    0 2px 16px rgba(0, 0, 0, 0.85),
+    0 0 22px rgba(245, 183, 99, 0.36);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse,
+  .animate-bounce {
+    animation: none !important;
+  }
+}
+
+.safe-scroll {
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.safe-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.safe-scroll::-webkit-scrollbar-thumb {
+  background: rgba(245, 183, 99, 0.32);
+  border-radius: 999px;
+}

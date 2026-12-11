@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+
+language: "en-US"
+inheritance: false
+
+reviews:
+  profile: "assertive"
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  enable_prompt_for_ai_agents: true
+
+  auto_review:
+    enabled: true
+    drafts: false
+    auto_incremental_review: true
+
+  tools:
+    ast-grep:
+      essential_rules: true
+    gitleaks:
+      enabled: true
+
+  path_instructions:
+    - path: "src/**/*.{ts,tsx}"
+      instructions: |
+        Verify strict TypeScript types, proper Three.js / R3F resource disposal and DPR scaling,
+        reduced-motion fallbacks, mobile-first >=44px touch targets, and clean Web Audio lifecycle.
